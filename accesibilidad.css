@@ -1,0 +1,92 @@
+/* ===== Botón y panel de accesibilidad ===== */
+#a11y-root{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:2147483000;font:600 18px/1.35 Arial,Helvetica,sans-serif;color:#14213d;text-align:left}
+#a11y-root,#a11y-root *{box-sizing:border-box;letter-spacing:normal!important;word-spacing:normal!important;text-shadow:none!important}
+:where(#a11y-root) button{font:inherit;color:inherit;cursor:pointer;margin:0}
+
+/* Botón azul con la persona */
+#a11y-btn{display:grid;place-items:center;width:64px;height:64px;padding:0;border-radius:50%;background:#0b57d0;border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.45);transition:transform .15s,background .15s}
+#a11y-btn:hover{background:#0a47aa;transform:scale(1.07)}
+#a11y-btn svg{width:42px;height:42px;display:block}
+#a11y-root button:focus-visible{outline:4px solid #ffc83d;outline-offset:3px;box-shadow:0 0 0 7px #14213d}
+
+/* Panel */
+#a11y-panel{position:absolute;left:0;bottom:calc(100% + 12px);width:min(390px,calc(100vw - 32px));max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);overflow-y:auto;background:#fff;color:#14213d;border:3px solid #0b57d0;border-radius:20px;box-shadow:0 14px 40px rgba(0,0,0,.5);padding:16px}
+#a11y-panel[hidden]{display:none}
+.a11y-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.a11y-top h2{margin:0;font:800 24px/1.1 Arial,Helvetica,sans-serif;color:#0b57d0}
+.a11y-close{min-height:46px;padding:6px 14px;border-radius:12px;border:2px solid #14213d;background:#fff;font-weight:800}
+.a11y-close:hover{background:#eef3fc}
+.a11y-sec{margin:16px 0 8px;font:800 15px/1.2 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.04em!important;color:#49566e}
+
+/* Tamaño de letra */
+.a11y-size{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch}
+.a11y-size button{min-height:56px;border-radius:14px;border:2px solid #0b57d0;background:#fff;color:#0b57d0;font-weight:800;font-size:22px}
+.a11y-size button:hover:not(:disabled){background:#e3edff}
+.a11y-size button:disabled{opacity:.4;cursor:not-allowed}
+#a11y-sizeval{display:grid;place-items:center;min-width:76px;font-weight:800;font-size:22px}
+
+/* Contraste */
+.a11y-contrast{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-contrast button{min-height:64px;padding:8px;border-radius:14px;border:3px solid #14213d;font-weight:800;font-size:17px;line-height:1.15;text-align:center}
+.a11y-contrast button[aria-pressed="true"]{outline:4px solid #0b57d0;outline-offset:2px}
+.a11y-contrast button[aria-pressed="true"]::after{content:" ✔"}
+.a11y-c0{background:#fff;color:#14213d}
+.a11y-c1{background:#fff;color:#000}
+.a11y-c2{background:#000;color:#ffd600;border-color:#ffd600!important}
+.a11y-c3{background:linear-gradient(90deg,#fff,#777);color:#000}
+
+/* Interruptores */
+.a11y-list{display:grid;gap:8px}
+.a11y-sw{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;padding:8px 12px;border-radius:14px;border:2px solid #b9c6dc;background:#f6f9fc;font-weight:700;font-size:17px;text-align:left}
+.a11y-sw:hover{background:#e9f0fb}
+.a11y-sw .st{flex:none;min-width:98px;text-align:center;padding:5px 10px;border-radius:999px;background:#dfe5ee;color:#33415c;font-weight:800;font-size:15px}
+.a11y-sw[aria-checked="true"]{border-color:#0b57d0;background:#e3edff}
+.a11y-sw[aria-checked="true"] .st{background:#0b57d0;color:#fff}
+
+.a11y-reset{display:block;width:100%;margin-top:16px;min-height:56px;border-radius:14px;border:2px solid #b3261e;background:#fff;color:#b3261e;font-weight:800;font-size:18px}
+.a11y-reset:hover{background:#fdecea}
+
+/* ===== Efectos sobre la página (el widget queda siempre intacto) ===== */
+
+/* Contraste: negro sobre blanco */
+html.a11y-c-light :is(body,body *):not(#a11y-root):not(#a11y-root *){background:#fff!important;background-image:none!important;color:#000!important;border-color:#000!important;box-shadow:none!important;text-shadow:none!important}
+html.a11y-c-light a:not(#a11y-root *){color:#0000b8!important;text-decoration:underline!important}
+html.a11y-c-light :is(button,.date):not(#a11y-root *){border:2px solid #000!important}
+html.a11y-c-light :is(.card,.day,.mapbox,.pbox,.polaroid,.hrs>div,.count div):not(#a11y-root *){border:2px solid #000!important}
+
+/* Contraste: amarillo sobre negro */
+html.a11y-c-dark :is(body,body *):not(#a11y-root):not(#a11y-root *){background:#000!important;background-image:none!important;color:#fff!important;border-color:#ffd600!important;box-shadow:none!important;text-shadow:none!important}
+html.a11y-c-dark :is(h1,h2,h3,b,strong,time):not(#a11y-root *){color:#ffd600!important}
+html.a11y-c-dark a:not(#a11y-root *){color:#ffd600!important;text-decoration:underline!important}
+html.a11y-c-dark :is(button,.date):not(#a11y-root *){border:2px solid #ffd600!important}
+html.a11y-c-dark :is(.card,.day,.mapbox,.pbox,.polaroid,.hrs>div,.count div):not(#a11y-root *){border:2px solid #ffd600!important}
+
+/* En contraste alto se quitan los adornos que dificultan la lectura */
+html.a11y-c-light :is(.bulbs,.snow,.deco,.fdeco,.cane),
+html.a11y-c-dark :is(.bulbs,.snow,.deco,.fdeco,.cane){display:none!important}
+
+/* Escala de grises */
+html.a11y-c-gray{filter:grayscale(1)}
+
+/* Letra más legible */
+html.a11y-font :is(body,body *):not(#a11y-root):not(#a11y-root *){font-family:Verdana,"DejaVu Sans",Arial,sans-serif!important;font-style:normal!important}
+/* Espaciado */
+html.a11y-lh :is(body,body *):not(#a11y-root):not(#a11y-root *){line-height:1.9!important}
+html.a11y-ls :is(body,body *):not(#a11y-root):not(#a11y-root *){letter-spacing:.07em!important;word-spacing:.18em!important}
+
+/* Resaltar enlaces */
+html.a11y-links a:not(#a11y-root *){text-decoration:underline!important;text-decoration-thickness:3px!important;text-underline-offset:4px!important;background-color:#fff3b0!important;color:#0a2a8a!important;outline:3px solid #ffb300!important;outline-offset:2px!important;border-radius:4px}
+
+/* Cursor grande */
+html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l16 9-7 2-3 7z' fill='black' stroke='white' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2,auto!important}
+
+/* Detener animaciones */
+html.a11y-motion{scroll-behavior:auto!important}
+html.a11y-motion :is(*,*::before,*::after):not(#a11y-root):not(#a11y-root *){animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.a11y-motion .snow{display:none!important}
+
+@media (max-width:480px){
+ #a11y-btn{width:60px;height:60px}
+ .a11y-contrast button{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){#a11y-btn{transition:none}}
