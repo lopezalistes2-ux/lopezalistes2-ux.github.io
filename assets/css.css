@@ -1,0 +1,314 @@
+@charset "UTF-8";
+body{                                       /*CAPA BODY PRINCIPAL*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+#body1{                             /*CAPA BODY PORTADA*/
+    background-color:#DAC2A6;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#main1{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3%;
+}
+
+#imgportada{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+}
+#header2{
+    display: flex;
+    background-color:#D1B592;
+}
+#fecha{                             /*CAPA FECHA*/
+    font-size: 1.4em;
+    display: flex;
+    justify-content: right;
+    text-align: right;
+    padding-top: 7%;
+    color: #94011B;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#divcab2{
+    width: 78%;
+}
+nav{                                /*CAPA NAV*/
+    background-color: #94011B;
+    height: 70px;
+}
+button{                         /*CAPA BUTTONS*/
+    margin-top: 0.3%;
+    margin-left: 1%;
+    padding: 13px;
+    width: 15%;
+    background-color: #94011B;
+    border: 3px solid #D7BB95;
+    color: #D7BB95;
+    font-size: 1.3em;
+}
+section{
+    display: flex;
+}
+#imgfestival{
+    margin-top: 15%;
+    margin-left: 15%;
+    height: 85%;
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px #94011B;
+}
+section{
+    background-color: #EAEADF;
+    height: 860px;
+}
+#article1{
+    width: 20%;
+}
+#article2{
+    width: 60%;
+    font-family: arial;
+    color: #94011B;
+    font-weight: bold;
+    margin-top: 4.5%;
+    margin-left: 3%;
+    font-size: 1.8em;
+    justify-content: center;
+    align-items: center;
+    text-align: justify;
+}
+#imglogopie{
+    margin-left: 35%;
+    width: 40%;
+    height: 23%;
+}
+footer{                         /*CAPA FOOTER*/
+    background-color: #94011B;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #D7BB95;
+    height: 50px;
+    font-size: 1.5em;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.fotossection2{
+    width: 34%;
+    text-align: justify;
+    color: #94011B;
+    font-weight: bold;
+    justify-content: center;
+    display: flex;
+}
+.fotossection2 img{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 7%;
+    margin-left: 10%;
+    box-shadow: 5px 5px 10px #94011B;
+}
+#imgsamurai{
+    margin-top: 20%;
+}
+#imgplano{
+    margin-top: 15%;
+}
+
+.fotossection3{
+    width: 33%;
+    text-align: justify;
+    color: #94011B;
+    font-weight: bold;
+}
+.fotossection3 img{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 7%;
+    margin-left: 10%;
+    box-shadow: 5px 5px 10px #94011B;
+}
+.fotossection3 #texto1{
+    font-size: 1.5em;
+    width: 60%;
+    margin-left: 12%;
+}
+.fotossection4 #texto2{
+    font-size: 1.5em;
+    width: 65%;
+    margin-left: 10%;
+}
+.fotossection4 #texto2 p{
+    margin: 0;
+}
+
+.fotossection4{
+    width: 33%;
+    text-align: justify;
+    color: #94011B;
+    font-weight: bold;
+}
+.fotossection4 img{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 4%;
+    margin-left: 10%;
+    box-shadow: 5px 5px 10px #94011B;
+}
+#imgbono{
+    width: 75%;
+    height: 65%;
+    margin-top: 20%;
+}
+iframe{
+    border: 3px solid #94011B;
+    border-radius: 10px;
+    margin-top: 20%;
+    margin-right: 10%;
+    box-shadow: 5px 5px 10px #94011B;
+    height: 65%;
+}
+form {                          /*CAPA FORMULARIO*/
+    justify-content: center;
+    background-color: #D1B592;
+    border: 3px solid #94011B;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    height: 650px;
+    margin-top: 12%;
+    padding-left: 5%;
+}
+
+.divformulario {
+    display: flex;
+    height: 50px;
+    align-items: center;
+    justify-content: left;
+    text-align: left;
+    gap: 45px;
+    
+}
+
+.divformulario label {
+    width: 75px;
+    text-align: left;
+    
+}
+
+.inputsprincipales{
+    width: 90%;
+    height: 20px;
+    border-radius: 10px;
+    border: 1px solid #94011B;
+    background-color: #EAEADF;
+}
+
+
+legend{
+    font-size: 1.5em;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #94011B;
+    width: 45%;
+    border-radius: 10px;
+    height: 12%;
+    transform: translateY(-95px);
+    background-color: #D1B592;
+    margin-left: 24%;
+}
+input[type=submit]{
+    width: 18%;
+    height: 45px;
+    font-size: 1.5em;
+    background-color: #94011B;
+    color: #D1B592;
+    font-weight: bold;
+}
+input[type=reset]{
+    width: 18%;
+    height: 45px;
+    font-size: 1.5em;
+    background-color: #94011B;
+    color: #D1B592;
+    font-weight: bold;
+}
+#envioreset{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 5%;
+    margin-right: 5%;
+}
+#contactos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    font-size: 1.3em;
+    margin-top: 5%;
+}
+#contactos p{
+    margin: 0;
+    margin-top: 2%;
+}
+input[type=checkbox]{
+    margin-top: 5%;
+}
+#divcheckbox label{
+    font-size: 1.3em;
+}
+label{
+    font-size: 1.3em;
+}
+#inputsform{
+    margin-left: 4%;
+    width: 50%;
+}
+.fotossection1{
+    width: 34%;
+    text-align: justify;
+    color: #94011B;
+    font-weight: bold;
+    justify-content: center;
+    
+}
+.fotossection1 #img1{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 7%;
+    margin-left: 10%;
+    box-shadow: 5px 5px 10px #94011B;
+    width: 63%;
+}
+.fotossection1 #img2{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 7%;
+    box-shadow: 5px 5px 10px #94011B;
+    width: 85%;
+    height: 85%;
+}
+#imgsamurai{
+    border: 4px solid #94011B;
+    border-radius: 10px;
+    margin-top: 20%;
+    box-shadow: 5px 5px 10px #94011B;
+    width: 80%;
+    height: 65%;
+}
+#campos{
+    transform: translateY(90px);
+}
